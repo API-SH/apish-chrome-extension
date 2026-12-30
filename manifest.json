@@ -3,7 +3,7 @@
   "name": "API.SH: Web Data to JSON",
   "short_name": "API.SH",
   "version": "0.2.1",
-  "description": "Turn the page you're on into clean JSON or CSV: profiles, posts, products, listings and more from around 1,000 popular websites.",
+  "description": "Turn the page you're on into clean JSON or CSV: profiles, posts, products, listings and more from hundreds of popular websites.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
